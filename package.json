@@ -1,7 +1,7 @@
 {
-  "name": "abletonlink",
-  "version": "0.1.3",
-  "description": "ableton link for node.js",
+  "name": "@mirage/abletonlink",
+  "version": "0.1.4",
+  "description": "ableton link for node.js with Link 3.1.3 features",
   "main": "index.js",
   "directories": {
     "example": "./example"
@@ -9,12 +9,12 @@
   "scripts": {
     "node-gyp": "node-gyp"
   },
-  "keywords": [],
+  "keywords": ["ableton", "link", "synchronization", "tempo", "beat", "music", "audio"],
   "repository": {
     "type": "git",
-    "url": "https://github.com/2bbb/node-abletonlink"
+    "url": "https://github.com/veacks/node-abletonlink"
   },
-  "author": "2bit [i@2bit.jp]",
+  "author": "Valentin Dubois - @veacks veacks.net@gmail.com",
   "license": "MIT",
   "dependencies": {
     "bindings": "^1.5.0",
